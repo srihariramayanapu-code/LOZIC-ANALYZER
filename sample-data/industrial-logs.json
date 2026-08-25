@@ -1,0 +1,101 @@
+[
+  {
+    "timestamp": "2026-08-25T14:20:31Z",
+    "sourceIP": "192.168.1.20",
+    "destinationIP": "192.168.1.10",
+    "sourcePort": 49152,
+    "destinationPort": 502,
+    "device": "PLC-01",
+    "protocol": "Modbus",
+    "event": "LOGIN_SUCCESS",
+    "rawLog": "2026-08-25 14:20:31 INFO PLC-01 192.168.1.20 LOGIN_SUCCESS user=operator protocol=Modbus port=502"
+  },
+  {
+    "timestamp": "2026-08-25T14:20:42Z",
+    "sourceIP": "192.168.1.105",
+    "destinationIP": "192.168.1.14",
+    "sourcePort": 51234,
+    "destinationPort": 102,
+    "device": "PLC-04",
+    "protocol": "S7Comm",
+    "event": "LOGIN_FAILED",
+    "rawLog": "2026-08-25 14:20:42 WARN PLC-04 192.168.1.105 LOGIN_FAILED user=admin protocol=S7Comm port=102"
+  },
+  {
+    "timestamp": "2026-08-25T14:20:43Z",
+    "sourceIP": "192.168.1.105",
+    "destinationIP": "192.168.1.14",
+    "sourcePort": 51235,
+    "destinationPort": 102,
+    "device": "PLC-04",
+    "protocol": "S7Comm",
+    "event": "LOGIN_FAILED",
+    "rawLog": "2026-08-25 14:20:43 WARN PLC-04 192.168.1.105 LOGIN_FAILED user=admin protocol=S7Comm port=102"
+  },
+  {
+    "timestamp": "2026-08-25T14:20:44Z",
+    "sourceIP": "192.168.1.105",
+    "destinationIP": "192.168.1.14",
+    "sourcePort": 51236,
+    "destinationPort": 102,
+    "device": "PLC-04",
+    "protocol": "S7Comm",
+    "event": "LOGIN_FAILED",
+    "rawLog": "2026-08-25 14:20:44 WARN PLC-04 192.168.1.105 LOGIN_FAILED user=admin protocol=S7Comm port=102"
+  },
+  {
+    "timestamp": "2026-08-25T14:20:45Z",
+    "sourceIP": "192.168.1.105",
+    "destinationIP": "192.168.1.14",
+    "sourcePort": 51237,
+    "destinationPort": 102,
+    "device": "PLC-04",
+    "protocol": "S7Comm",
+    "event": "LOGIN_FAILED",
+    "rawLog": "2026-08-25 14:20:45 ALERT PLC-04 192.168.1.105 LOGIN_FAILED user=admin protocol=S7Comm port=102"
+  },
+  {
+    "timestamp": "2026-08-25T14:21:03Z",
+    "sourceIP": "10.0.0.45",
+    "destinationIP": "10.0.0.1",
+    "sourcePort": 60001,
+    "destinationPort": 80,
+    "device": "SCADA-01",
+    "protocol": "TCP",
+    "event": "PORT_SCAN",
+    "rawLog": "2026-08-25 14:21:03 ALERT SCADA-01 10.0.0.45 PORT_SCAN ports=21,22,23,80,443"
+  },
+  {
+    "timestamp": "2026-08-25T14:21:45Z",
+    "sourceIP": "10.0.0.77",
+    "destinationIP": "192.168.1.12",
+    "sourcePort": 54321,
+    "destinationPort": 502,
+    "device": "PLC-02",
+    "protocol": "Modbus",
+    "event": "UNAUTHORIZED_WRITE",
+    "rawLog": "2026-08-25 14:21:45 ALERT PLC-02 10.0.0.77 UNAUTHORIZED_WRITE register=40001"
+  },
+  {
+    "timestamp": "2026-08-25T14:22:01Z",
+    "sourceIP": "172.16.0.12",
+    "destinationIP": "172.16.0.2",
+    "sourcePort": 34567,
+    "destinationPort": 3306,
+    "device": "DB-SERVER-01",
+    "protocol": "MySQL",
+    "event": "SQL_INJECTION",
+    "rawLog": "2026-08-25 14:22:01 WARN DB-SERVER-01 172.16.0.12 SQL_INJECTION payload=\"' OR 1=1 --\""
+  },
+  {
+    "timestamp": "2026-08-25T14:22:15Z",
+    "sourceIP": "192.168.1.210",
+    "destinationIP": "192.168.1.1",
+    "sourcePort": 55443,
+    "destinationPort": 445,
+    "device": "WORKSTATION-09",
+    "protocol": "SMB",
+    "event": "COMMAND_INJECTION",
+    "rawLog": "2026-08-25 14:22:15 ALERT WORKSTATION-09 192.168.1.210 COMMAND_INJECTION command=\"cmd.exe /c powershell\""
+  }
+]
